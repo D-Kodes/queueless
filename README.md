@@ -2,7 +2,7 @@
 
 > Nobody should spend an hour standing in a waiting room.
 
-**Live demo:** _add your Render URL here_ · Demo logins are one click away on the login page.
+**Live demo:** https://queueless-xhrl.onrender.com · Demo logins are one click away on the login page.
 
 QueueLess replaces the physical line with a virtual one. A customer scans a QR code at the door, picks a service and gets a ticket on their phone, with **no app and no sign-up**. They see their position and estimated wait update live, and their phone buzzes the moment staff call them. Staff run the line from a one-tap console that is safe to use from several desks at once. Owners get analytics on wait times, no-shows and peak hours so they can plan staffing.
 
